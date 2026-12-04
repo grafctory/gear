@@ -1,6 +1,6 @@
 {
   "name": "@grafctory/gear-gcp",
-  "version": "0.6.2",
+  "version": "0.7.0",
   "description": "Google Cloud service implementations for @grafctory/gear.",
   "keywords": [
     "typescript",
@@ -57,12 +57,12 @@
     "google-auth-library": "^11.3.1"
   },
   "devDependencies": {
-    "@grafctory/gear": "^0.6.2",
+    "@grafctory/gear": "^0.7.0",
     "@types/node": "^25.9.3",
     "typescript": "^6.0.3",
     "vitest": "^4.0.13"
   },
   "peerDependencies": {
-    "@grafctory/gear": "^0.6.2"
+    "@grafctory/gear": "^0.7.0"
   }
 }
