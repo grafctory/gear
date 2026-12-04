@@ -10,6 +10,11 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [0.7.0](https://github.com/grafctory/gear/compare/v0.6.2...HEAD)
 
+### Changed
+
+- **Breaking**: Upgrade `@grafctory/core` to `^0.15.0` and `@grafctory/tape` to `^0.14.0`; projects using Core or Tape
+  alongside this package raise their own dependencies to match, so that every package shares a single copy of each
+
 ## [0.6.2](https://github.com/grafctory/gear/compare/v0.6.1...v0.6.2) - 2026-11-26
 
 ### Changed

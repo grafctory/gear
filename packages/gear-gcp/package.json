@@ -52,7 +52,7 @@
   },
   "dependencies": {
     "@google-cloud/secret-manager": "^7.2.0",
-    "@grafctory/core": "^0.14.0",
+    "@grafctory/core": "^0.15.0",
     "gcp-metadata": "^9.2.1",
     "google-auth-library": "^11.3.1"
   },
