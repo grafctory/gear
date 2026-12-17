@@ -10,6 +10,11 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased](https://github.com/grafctory/gear/compare/v0.7.0...HEAD)
 
+### Security
+
+- Upgrade the `vite` development dependency to `8.4.4`, fixing GHSA-p4f5-76q4-ffq7 in the test and build tooling;
+  published packages are not affected
+
 ## [0.7.0](https://github.com/grafctory/gear/compare/v0.6.2...v0.7.0) - 2026-12-04
 
 ### Changed
