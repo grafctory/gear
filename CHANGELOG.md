@@ -10,6 +10,11 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [0.8.0](https://github.com/grafctory/gear/compare/v0.7.0...HEAD)
 
+### Changed
+
+- **Breaking**: Upgrade `@grafctory/core` to `^0.16.0` and `@grafctory/tape` to `^0.15.0`; projects using Core or Tape
+  alongside these packages raise their own dependencies to match, so that every package shares a single copy of each
+
 ### Security
 
 - Upgrade the `vite` development dependency to `8.4.4`, fixing GHSA-p4f5-76q4-ffq7 in the test and build tooling;
