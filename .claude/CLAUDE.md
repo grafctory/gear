@@ -21,6 +21,14 @@ contribute the ready-made tasks and run under its executor.
 - [@grafctory/core](https://github.com/grafctory/core) - Core utilities and shared types
 - [@grafctory/flow](https://github.com/grafctory/flow) - Composable async iterable processing
 - [@grafctory/tape](https://github.com/grafctory/tape) - Simplified facade for the LogTape logging framework
+- [@google-cloud/secret-manager](https://cloud.google.com/nodejs/docs/reference/secret-manager/latest) - Secret Manager
+  client behind the secrets `gear-gcp` exposes
+  ([GitHub](https://github.com/googleapis/google-cloud-node/tree/HEAD/packages/google-cloud-secretmanager))
+- [gcp-metadata](https://github.com/googleapis/google-cloud-node/tree/HEAD/core/packages/gcp-metadata) - reads the
+  project and environment of a Google Cloud runtime for `gear-gcp`
+- [google-auth-library](https://cloud.google.com/nodejs/docs/reference/google-auth-library/latest) - application default
+  credentials behind the `gear-gcp` calls
+  ([GitHub](https://github.com/googleapis/google-cloud-node/tree/HEAD/core/packages/google-auth-library-nodejs))
 
 # NPM Scripts
 
