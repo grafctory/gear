@@ -8,15 +8,29 @@
   "readme": "README.md",
   "hostedBaseUrl": "https://grafctory.github.io/gear/",
   "useFirstParagraphOfCommentAsSummary": true,
-  "favicon": "https://www.metreeca.com/200.svg",
-  "sourceLinkExternal": true,
-  "markdownLinkExternal": true,
+  "highlightLanguages": [
+    "shell",
+    "typescript"
+  ],
   "externalSymbolLinkMappings": {
     "global": {
       "Error": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error",
       "TypeError": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypeError"
+    },
+    "typescript": {
+      "Promise": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise"
+    },
+    "@grafctory/core": {
+      "*": "https://grafctory.github.io/core/",
+      "Awaitable": "https://grafctory.github.io/core/types/async.Awaitable.html",
+      "Bucket": "https://grafctory.github.io/core/types/bucket.Bucket.html",
+      "Defined": "https://grafctory.github.io/core/types/index.Defined.html",
+      "URLLike": "https://grafctory.github.io/core/types/index.URLLike.html"
     }
   },
+  "favicon": "https://www.metreeca.com/200.svg",
+  "sourceLinkExternal": true,
+  "markdownLinkExternal": true,
   "navigationLinks": {
     "GitHub": "https://github.com/grafctory/gear"
   },
@@ -26,13 +40,10 @@
   "headings": {
     "readme": false
   },
-  "highlightLanguages": [
-    "shell",
-    "typescript"
-  ],
   "packageOptions": {
     "tsconfig": "./tsconfig.build.json",
     "includeVersion": true,
+    "excludeExternals": true,
     "sortEntryPoints": false,
     "sort": [
       "source-order"
